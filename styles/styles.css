@@ -1,17 +1,4 @@
 /* Class Selectors */
-.box {
-    margin: 1rem;
-    border: 1px solid black;
-    padding: 1rem;
-    background-color: rgb(230, 222, 222);
-    color: #000;
-
-}
-
-.indent {
-    padding-left: 2rem;
-}
-
 * {
     margin: 0;
     padding: 0;
@@ -24,48 +11,61 @@
 
 nav {
     background-color: var(--primary-color);
-    padding: 10px;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
 }
 
 nav a {
-    color: white;
+    color: #fff;
     display: block;
-    padding: 20px;
-
+    padding: 0.5rem;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 700;
 }
 
-h1 {
-    color: var(--primary-color);
+header,
+.grid,
+footer {
+    max-width: 840px;
+    margin: 0 auto;
 }
 
-img {
-    width: 150px;
-    height: auto;
-    border: 1px solid black;
-    padding: 2px;
-    box-shadow: 0 0 30px gray;
+.grid {
+    display: grid;
+    align-items: start;
 }
 
 main {
-    max-width: 840px;
+    grid-column: 2 / 3;
+    margin: 1rem;
 }
 
 aside {
     width: 20rem;
-    text-align: center;
     position: relative;
+    text-align: center;
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    margin-top: 2rem;
 }
 
 aside img {
-    width: 200px;
+    width: 100%;
     height: auto;
+    display: block;
 }
 
 aside h2 {
     position: absolute;
-    top: 20px;
-    left: 115px;
-
+    top: 2rem;
+    left: 7.5rem;
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: black;
 }
 
 main img {
@@ -78,12 +78,32 @@ main img {
     box-shadow: 0 0 30px gray;
 }
 
+h1 {
+    color: var(--primary-color);
+    border-bottom: 1px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
 p {
     padding: 0;
 }
 
+.box {
+    margin: 1rem;
+    border: 1px solid black;
+    padding: 1rem;
+    background-color: rgb(230, 222, 222);
+    color: #000;
+}
+
+.indent {
+    padding-left: 2rem;
+}
+
 footer {
-    margin-top: 15px;
+    margin-top: 1rem;
     border-top: 1px solid #000;
+    padding: 1rem 0;
     text-align: center;
 }
